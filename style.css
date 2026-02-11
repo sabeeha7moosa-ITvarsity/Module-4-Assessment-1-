@@ -1,0 +1,93 @@
+body{
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    background-color: #ffffff;
+}
+
+h1{
+    text-align: center;
+    font-family: 'georgia', serif;
+    color: #ff4757;
+    margin-top: 20px;
+}
+
+#left-column{
+    width: 60%;
+    float: left;
+    background-color: #f7cc06;
+}
+
+#right-column img{
+    width: 230px;
+    margin-left: 150px;
+    margin-top: 120px;
+}
+
+img#logo{
+    position: fixed;
+    width: 150px;
+    bottom: 20px;
+    right: 10px;
+}
+
+/*==================== MY IMAGES STYLING ====================*/
+
+img#attire-01{
+    width: 65px;
+    height: auto;
+}
+
+img#attire-02{
+    width: 85px;
+    height: auto;
+}
+
+img#attire-03{
+    width: 40px;
+    height: auto;
+}
+
+img#attire-04-a{
+    width: 270px;
+    height: auto;
+}
+img#attire-04-b{
+    width: 150px;
+    height: auto;
+}
+
+img#attire-05{
+    width: 207px;
+    height: auto;
+}
+
+img#attire-06{
+    width: 150px;
+    height: auto;
+}
+
+img#attire-06-a{
+    width: 360px;
+    height: auto;
+}
+
+img#attire-07{
+    width: 250px;
+    height: auto;
+}
+
+img#attire-08{
+    width: 190px;
+    height: auto;
+}
+
+img#attire-08-a{
+    width: 130px;
+    height: auto;
+}
+
+img#attire-09{
+    width: 80px;
+    height: auto;
+}
